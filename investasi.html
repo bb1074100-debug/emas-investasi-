@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Investasi Emas</title>
+
+<style>
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background: #f5f5f5;
+}
+
+.header {
+    background: #cbb98b;
+    padding: 15px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.saldo {
+    font-size: 14px;
+}
+
+.nav {
+    display: flex;
+    background: #7b1730;
+    color: white;
+}
+
+.nav div {
+    flex: 1;
+    padding: 12px;
+    text-align: center;
+}
+
+.nav .active {
+    background: #5f0f24;
+}
+
+.card {
+    background: white;
+    margin: 15px;
+    padding: 15px;
+    border-radius: 8px;
+}
+
+.grid {
+    display: flex;
+    gap: 10px;
+}
+
+.box {
+    background: #f0f0f0;
+    padding: 10px;
+    flex: 1;
+    border-radius: 6px;
+}
+
+.btn {
+    margin-top: 15px;
+    background: #cbb98b;
+    border: none;
+    padding: 12px;
+    width: 100%;
+    font-size: 16px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.footer {
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+    background: #ddd;
+    display: flex;
+}
+
+.footer div {
+    flex: 1;
+    padding: 10px;
+    text-align: center;
+    font-size: 12px;
+}
+</style>
+</head>
+
+<body>
+
+<div class="header">
+    <div class="saldo">
+        Saldo Akun<br><b>IDR 0</b>
+    </div>
+    <div>🔔 ⚙️</div>
+</div>
+
+<div class="nav">
+    <div class="active">Dana bulanan</div>
+    <div>Keuangan</div>
+    <div>Kegiatan</div>
+</div>
+
+<!-- PRODUK 50K -->
+<div class="card">
+  <h3>Investasi Emas Pemula</h3>
+  <p>Modal: <b>IDR 50.000</b></p>
+  <p>Durasi: <b>30 Hari</b></p>
+  <p>Estimasi total: <b>IDR 1.500.000</b></p>
+  <a href="https://forms.gle/cA2dNNN8t8SJE11a9" target="_blank">
+    <button class="btn">Investasi Sekarang →</button>
+  </a>
+</div>
+
+<!-- PRODUK 100K -->
+<div class="card">
+  <h3>Investasi Emas Basic</h3>
+  <p>Modal: <b>IDR 100.000</b></p>
+  <p>Durasi: <b>35 Hari</b></p>
+  <p>Estimasi total: <b>IDR 3.500.000</b></p>
+  <a href="https://forms.gle/cA2dNNN8t8SJE11a9" target="_blank">
+    <button class="btn">Investasi Sekarang →</button>
+  </a>
+</div>
+
+<!-- PRODUK 250K -->
+<div class="card">
+  <h3>Investasi Emas Menengah</h3>
+  <p>Modal: <b>IDR 250.000</b></p>
+  <p>Durasi: <b>40 Hari</b></p>
+  <p>Estimasi total: <b>IDR 10.000.000</b></p>
+  <a href="https://forms.gle/cA2dNNN8t8SJE11a9" target="_blank">
+    <button class="btn">Investasi Sekarang →</button>
+  </a>
+</div>
+
+<!-- PRODUK 500K -->
+<div class="card">
+  <h3>Investasi Emas Premium</h3>
+  <p>Modal: <b>IDR 500.000</b></p>
+  <p>Durasi: <b>45 Hari</b></p>
+  <p>Estimasi total: <b>IDR 22.500.000</b></p>
+  <a href="https://forms.gle/cA2dNNN8t8SJE11a9" target="_blank">
+    <button class="btn">Investasi Sekarang →</button>
+  </a>
+</div>
+
+<!-- PRODUK 1JT -->
+<div class="card">
+  <h3>Investasi Emas Eksklusif</h3>
+  <p>Modal: <b>IDR 1.000.000</b></p>
+  <p>Durasi: <b>60 Hari</b></p>
+  <p>Estimasi total: <b>IDR 60.000.000</b></p>
+  <a href="https://forms.gle/cA2dNNN8t8SJE11a9" target="_blank">
+    <button class="btn">Investasi Sekarang →</button>
+  </a>
+</div>
+
+<div class="footer">
+    <div>🏠 Beranda</div>
+    <div>📈 Investasi</div>
+    <div>🎁 Promo</div>
+    <div>👤 Profil</div>
+</div>
+
+</body>
+</html>
